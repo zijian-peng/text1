@@ -1,5 +1,17 @@
 public class Hello {
     public static void main(String[] args) {
         System.out.println("Hello GitHub!");
+        // 新增：功能模块初始化
+        initModule();
+        System.out.println("模块已启动");
+    }
+    
+    /**
+     * 初始化功能模块
+     * 用于演示团队协作中的代码开发流程
+     */
+    private static void initModule() {
+        System.out.println("正在初始化功能模块...");
+        // TODO: 后续迭代中完善具体实现
     }
 }
